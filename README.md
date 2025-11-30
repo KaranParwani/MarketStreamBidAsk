@@ -39,7 +39,7 @@ Install dependencies:
 npm install
 ```
 
-Run normally: Consumer and API Endpoints
+Run normally: Producer and API Endpoints
 
 ```
 node index.js
